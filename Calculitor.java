@@ -3,7 +3,7 @@ package calculator;
 import java.util.Scanner;
 
 
- calculator (console app)
+ //calculator (console app)
  
 
 public class Calculitor {
@@ -14,7 +14,6 @@ public class Calculitor {
         char c;
         System.out.print("Enter first number : ");
         num1 = scan.nextDouble();
-
         System.out.print("Enter second number : ");
         num2 = scan.nextDouble();
         System.out.print("Enter operator (+, -, *, /) : ");
